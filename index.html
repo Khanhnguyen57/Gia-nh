@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tặng embe pthuy</title>
+    <title>Giáng sinh vui vẻ</title>
     
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
@@ -91,7 +91,7 @@
         bgMusic.loop = true; bgMusic.volume = 1.0;
 
         const loader = new THREE.TextureLoader();
-        const photoFiles = ["../pthuy/z7359931799090_1e485caa9e07c8b36563c155f79b6900.jpg", "../pthuy/z7359931808899_2162c821eaaa4e897ddb965c21087480.jpg", "../pthuy/z7359931816999_023ea5ba4ae67b605ab61e67b51a75c2.jpg", "../pthuy/z7359931830790_ddead24ff511021a5b689e3d12cc6ba5.jpg", "../pthuy/z7359931842044_2746f0d047a74a94c0577850471b2884.jpg"];
+        const photoFiles = ["../pthuy/1.jpg", "../pthuy/2.jpg", "../pthuy/3.jpg", "../pthuy/4.jpg", "../pthuy/5.jpg"];
         const photoTextures = [];
         photoFiles.forEach((f, i) => photoTextures[i] = loader.load(f));
 
@@ -322,7 +322,7 @@
             lCtx.font = 'bold 120px "Segoe UI", sans-serif';
             lCtx.fillStyle = '#FF69B4'; lCtx.textAlign = 'center';
             lCtx.shadowColor = "#FF1493"; lCtx.shadowBlur = 40; 
-            lCtx.fillText("Phương Thuỳ ❤️", 512, 130);
+            lCtx.fillText("❤️❤️❤️", 512, 130);
             const loveTex = new THREE.CanvasTexture(loveCanvas);
             const loveMat = new THREE.MeshBasicMaterial({ map: loveTex, transparent: true, blending: THREE.AdditiveBlending });
             loveMesh = new THREE.Mesh(new THREE.PlaneGeometry(70, 18), loveMat);
